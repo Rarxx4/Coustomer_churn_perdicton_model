@@ -1,0 +1,25 @@
+{
+  "model_name": "LogisticRegression",
+  "n_trials": 40,
+  "best_cv_roc_auc": 0.846034044673306,
+  "best_params": {
+    "C": 0.11019297565620931
+  },
+  "held_out_test_metrics_after_tuning": {
+    "accuracy": 0.7317246273953159,
+    "precision": 0.4966216216216216,
+    "recall": 0.786096256684492,
+    "f1_score": 0.6086956521739131,
+    "roc_auc": 0.8415820610194011
+  },
+  "baseline_test_metrics": {
+    "accuracy": 0.7352732434350603,
+    "precision": 0.5008431703204047,
+    "recall": 0.7941176470588235,
+    "f1_score": 0.6142709410548087,
+    "roc_auc": 0.8416931462967269,
+    "cv_roc_auc_mean": 0.8458313193356612,
+    "cv_roc_auc_std": 0.011108472054569862
+  },
+  "generated_at": "2026-08-14T13:11:08.459296+00:00"
+}

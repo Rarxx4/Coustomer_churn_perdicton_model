@@ -1,0 +1,18 @@
+.venv/
+.venv-1/
+__pycache__/
+*.pyc
+*~
+
+.DS_Store
+.env
+
+.pytest_cache/
+catboost_info/
+
+# raw dataset — regenerate via `python -m ml_pipeline.data_loader`
+data/raw/*.csv
+data/raw/*.parquet
+
+# artifacts/ and vector_store/ ARE tracked on purpose so the project
+# is demoable out-of-the-box without retraining or re-ingesting.

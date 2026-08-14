@@ -1,0 +1,53 @@
+{
+  "generated_at": "2026-08-14T13:10:40.772585+00:00",
+  "config_note": "baseline (untuned) configs",
+  "results": {
+    "LogisticRegression": {
+      "accuracy": 0.7352732434350603,
+      "precision": 0.5008431703204047,
+      "recall": 0.7941176470588235,
+      "f1_score": 0.6142709410548087,
+      "roc_auc": 0.8416931462967269,
+      "cv_roc_auc_mean": 0.8458313193356612,
+      "cv_roc_auc_std": 0.011108472054569862
+    },
+    "RandomForest": {
+      "accuracy": 0.772888573456352,
+      "precision": 0.5636792452830188,
+      "recall": 0.6390374331550802,
+      "f1_score": 0.5989974937343359,
+      "roc_auc": 0.8363791366348912,
+      "cv_roc_auc_mean": 0.8399700503136523,
+      "cv_roc_auc_std": 0.009308871822044772
+    },
+    "XGBoost": {
+      "accuracy": 0.765791341376863,
+      "precision": 0.5484581497797357,
+      "recall": 0.6657754010695187,
+      "f1_score": 0.6014492753623188,
+      "roc_auc": 0.8261114986178923,
+      "cv_roc_auc_mean": 0.8267646502542487,
+      "cv_roc_auc_std": 0.007681567477750004
+    },
+    "LightGBM": {
+      "accuracy": 0.7608232789212207,
+      "precision": 0.5415730337078651,
+      "recall": 0.6443850267379679,
+      "f1_score": 0.5885225885225885,
+      "roc_auc": 0.8203208556149733,
+      "cv_roc_auc_mean": 0.8206376766464244,
+      "cv_roc_auc_std": 0.008600165105570549
+    },
+    "CatBoost": {
+      "accuracy": 0.7650816181689141,
+      "precision": 0.5427435387673957,
+      "recall": 0.7299465240641712,
+      "f1_score": 0.6225769669327252,
+      "roc_auc": 0.8355395386085922,
+      "cv_roc_auc_mean": 0.8347116530691665,
+      "cv_roc_auc_std": 0.008721406009452318
+    }
+  },
+  "best_model_name": "LogisticRegression",
+  "selection_metric": "roc_auc"
+}

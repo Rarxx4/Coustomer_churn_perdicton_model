@@ -1,9 +1,7 @@
 # Customer Churn Retention System
 
 An ML-powered churn prediction system with SHAP explainability, a FastAPI backend, a
-multi-agent retention-strategy pipeline, and a production RAG system backed by FAISS —
-built as a full-stack AI/ML engineering portfolio project.
-
+multi-agent retention-strategy pipeline, and a production RAG system backed by FAISS .
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![FastAPI](https://img.shields.io/badge/API-FastAPI-009688)](https://fastapi.tiangolo.com/)
 [![SHAP](https://img.shields.io/badge/Explainability-SHAP-orange)](https://shap.readthedocs.io/)
